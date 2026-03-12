@@ -1,0 +1,392 @@
+:root{
+    --dark: #191918;
+    --gray: #696871;
+    --puurple: #5454D4;
+    --orange: #FF7143;
+}
+
+main{
+    margin-top: 141px;
+}
+
+html{
+    scroll-padding: 100px;
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    padding-block: 30px;
+    position: fixed;
+    width: 100%;
+    background: white;
+    z-index: 999;
+    top: 0;
+}
+
+body{
+    font-family: "DM sans", sans-serif;
+}
+
+[class*="__container"]{
+    max-width: 1069px;
+    margin-inline: auto;
+}
+
+.header__nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__list{
+    display: flex;
+    gap: 49px;
+}
+
+ul{
+    list-style: none;
+}
+
+.header__list-link{
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: -0,47px;
+    color: var(--gray);
+    transition: color 0.5s;
+}
+
+.header__list-link.active{
+    color: var(--dark);
+    border-bottom: 2px solid var(--puurple);
+    padding-bottom: 10px;
+}
+.header__list-link:hover{
+    color: var(--dark);
+}
+
+.header__button, .hero__button{
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    color: white;
+    padding: 19px 59px;
+    border-radius: 10px;
+    transition: 0.5s;
+
+}
+
+.header__button{
+        background: var(--orange);
+}
+
+.header__button:hover, .hero__button:hover {
+    opacity:80%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero{
+    padding-block: 70px;
+}
+
+.hero__container{
+    position: relative;
+}
+
+.hero__content{
+    max-width: 423px;
+    padding-block: 92px;
+}
+
+.hero__image{
+    position: absolute;
+    top: 0;
+    right: -75px;
+}
+
+.hero__title{
+    font-weight: 800;
+    font-size: 80px;
+    letter-spacing: -2.5;
+    line-height: 77px;
+    color: var(--dark);
+}
+
+.hero__desc{
+    font-family: "Mulish",sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.63px;
+    line-height: 30px;
+    color: var(--gray);
+    margin-top: 30px;
+}
+
+.hero__buttons{
+    margin-top: 50px;
+    display: flex;
+    gap: 40px;
+}
+
+.hero__button{
+    background: var(--puurple);
+}
+
+.hero__scroll{
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e7e7e7;
+    border-radius: 100px;
+}
+
+.compales{
+    padding-block: 30px;
+}
+
+.compales__list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.features{
+    padding-block: 120px;
+}
+
+.features__container{
+    display: flex;
+    flex-direction: column;
+    gap: 69px;
+}
+
+.feature{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.feature__content{
+    max-width: 459px;
+    flex-direction: column;
+    gap: 30px;
+    display: flex;
+}
+
+.feature__title{
+    font-weight: 700;
+    font-size: 50px;
+    letter-spacing: -1.56;
+    line-height: 57px;
+    color: var(--dark);
+}
+
+.feature__desc{
+    font-family: "Mulish",sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.63px;
+    line-height: 30px;
+    color: var(--gray);
+    margin-top: 30px;
+}
+
+.feature__link{
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.63px;
+    color: var(--puurple);
+}
+
+.feature__link:hover{
+    text-decoration: underline;
+}
+
+.mini-features{
+    padding-block: 32px
+    ;
+}
+
+.mini-feature__container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 74px;
+}
+
+.mini-feature{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.mini-feature__header{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.mini-feature__title{
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: -0.75px;
+    line-height: 36px;
+}
+
+.mini-feature__desc{
+    font-family: "Mulish",sans-serif;
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    line-height: 24px;
+    color: var(--gray);
+}
+
+.mini-feature__image{
+    height: 97px;
+}
+
+.subscr{
+    padding-block: 118px 158px;
+}
+
+.subscr__container{
+    display: flex;
+    flex-direction: column;
+    gap: 82px;
+}
+
+.subscr__header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subscr__title{
+    font-weight: 700;
+    font-size: 60px;
+    letter-spacing: -1.88px;
+    line-height: 70px;
+
+}
+
+.subscr__button{
+    display: flex;
+    border-block: 5px solid #F7F7FB;
+    border-inline: 6px solid #F7F7FB;
+    border-radius: 10px;
+}
+
+.subscr__tab{
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    border: none;
+    background:#F7F7FB;
+    padding: 17px 56px;
+    border-radius: 0px 10px 10px 0px;
+    color: var(--dark);
+    cursor:pointer ;
+
+}
+
+.subscr__tab-active{
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    border: none;
+    background:var(--puurple);
+    padding: 17px 56px;
+    border-radius: 10px 0px 0px 10px;
+    color: white;
+    cursor:pointer ;
+}
+
+.subscr__plans{
+    display: grid;
+    grid-template-columns: 1fr 1.14fr 1fr;
+    gap: 17px;
+    
+}
+
+.subscr__plan{
+    padding: 34px 21px 27px;
+    background: #F7F7FB;
+    border-radius: 10px;
+    text-align: center;
+}
+.subscr__plan-active{
+    padding: 34px 21px 27px;
+    background:var(--orange);
+    border-radius: 10px;
+    text-align: center;
+
+}
+
+.subscr__plan-title{
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.56px;
+    line-height: 28px;
+    color: var(--gray);
+}
+
+.subscr__plan-price{
+    font-weight: 700;
+    font-size: 60px;
+    letter-spacing: -1.03px;
+    line-height: 56px;
+    color: var(--dark);
+    margin-top: 22px;
+}
+
+.subscr__plan-price>span{
+    font-size: 28px;
+}
+
+.subscr__plan-features{
+    font-family: "Mulish",sans-serif;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    line-height: 50px;
+    color: var(--dark);
+    margin-top: 28px;
+}
+
+.subscr__plan-button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background: white;
+    padding-block: 19px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    margin-top: 36px;
+}
+
+.subscr__plan-active .subscr__plan-title{
+    color: rgba(255, 255, 255, 70%);
+}
+
+.subscr__plan-active .subscr__plan-price,
+.subscr__plan-active .subscr__plan-features,
+.subscr__plan-active .subscr__plan-button{
+    color: white;
+}
+
+.subscr__plan-active .subscr__plan-button{
+   background: #9F3919;
+}
